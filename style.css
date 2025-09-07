@@ -293,39 +293,39 @@
 
 /* section 2 start  */
 /* --- Layout --- */
-.projects-section {
+/* Section */
+.latest-projects-section {
   background: #111;
   color: #fff;
   padding: 40px 0;
 }
 
-.projects-wrapper {
+.latest-projects-wrapper {
   display: flex;
-  align-items: stretch; /* left aur right equal height */
+  align-items: stretch;
   gap: 2px;
 }
 
-/* Left side content */
-.left-content {
-    margin-top: 35px;
-    height: 615px;
-    background: #1a1a1a;
-    padding: 40px 25px;
-    flex: 0 0 30%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+/* Left side */
+.latest-left {
+  margin-top: 35px;
+  height: 615px;
+  background: #1a1a1a;
+  padding: 40px 25px;
+  flex: 0 0 30%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
-.left-content .section-subtitle {
+.latest-left .latest-subtitle {
   color: #f7b90f;
   font-weight: 600;
   font-size: 14px;
   display: inline-block;
   margin-bottom: 12px;
 }
-
-.left-content .section-subtitle::after {
+.latest-left .latest-subtitle::after {
   content: "";
   display: block;
   width: 36px;
@@ -333,41 +333,40 @@
   background: #f7b90f;
   margin-top: 8px;
 }
-
-.left-content .section-title {
+.latest-left .latest-title {
   font-size: 22px;
   font-weight: 700;
   margin: 10px 0 12px;
 }
-
-.left-content p {
+.latest-left p {
   font-size: 14px;
   color: #bdbdbd;
   line-height: 1.6;
 }
 
-/* Right side content */
-.right-content {
+/* Right side */
+.latest-right {
   flex: 1;
   display: flex;
   flex-direction: column;
   background: #000;
 }
 
-/* --- Card (height increased + IMG placeholder) --- */
-:root { --project-card-h: 520px; } /* yahan se height control karo */
-.projects-slider {
+:root {
+  --latest-card-h: 520px;
+}
+.latest-slider {
   display: flex;
-  flex: 1; /* slider ko max height do */
+  flex: 1;
   gap: 2px;
 }
-.project-card {
+.latest-card {
   position: relative;
   flex: 1;
-  height: var(--project-card-h);
+  height: var(--latest-card-h);
   overflow: hidden;
 }
-.project-img {
+.latest-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -375,92 +374,92 @@
 }
 
 /* Overlay/Text */
-.project-overlay {
+.latest-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0) 55%);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0) 55%);
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   padding: 20px;
 }
-.project-tags {
+.latest-tags {
   position: absolute;
   top: 14px;
   left: 14px;
   display: flex;
   gap: 6px;
 }
-.project-tags span {
-  background: rgba(255,255,255,0.2);
+.latest-tags span {
+  background: rgba(255, 255, 255, 0.2);
   padding: 2px 8px;
   font-size: 12px;
   border-radius: 3px;
 }
-.project-number {
+.latest-number {
   position: absolute;
   top: 14px;
   right: 14px;
   font-weight: 700;
   font-size: 18px;
 }
-.project-info h3 {
+.latest-info h3 {
   margin: 8px 0 4px;
   font-size: 18px;
   font-weight: 700;
 }
-.project-info p {
+.latest-info p {
   margin: 0;
   color: #ddd;
   font-size: 13px;
 }
 
-/* Bottom nav (pure black bg like figma) */
-.projects-nav {
-    height: 70px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #000;
-    padding: 14px 18px;
-    margin-top: 20px;
+/* Bottom nav */
+.latest-nav {
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;
+  padding: 14px 18px;
+  margin-top: 20px;
 }
-.nav-arrows button {
+.latest-arrows button {
   background: #111;
   border: 1px solid #333;
   color: #fff;
   padding: 6px 12px;
   cursor: pointer;
-  transition: .25s;
+  transition: 0.25s;
 }
-.nav-arrows button:hover {
+.latest-arrows button:hover {
   background: #f7b90f;
   color: #000;
 }
-.nav-dots {
+.latest-dots {
   display: flex;
   gap: 6px;
 }
-.nav-dots span {
+.latest-dots span {
   width: 10px;
   height: 10px;
   border-radius: 50%;
   background: #333;
   display: inline-block;
 }
-.nav-dots .active {
+.latest-dots .active {
   background: #f7b90f;
 }
-.nav-btn a {
+.latest-btn a {
   background: #f7b90f;
   color: #000;
   text-decoration: none;
   padding: 8px 20px;
   font-weight: 600;
   border-radius: 2px;
-  transition: .25s;
+  transition: 0.25s;
 }
-.nav-btn a:hover {
+.latest-btn a:hover {
   background: #e0a800;
 }
 
