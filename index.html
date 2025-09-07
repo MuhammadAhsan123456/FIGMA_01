@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom Navbar with Sidebar</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Poppins:wght@300;600&family=Lora:wght@400&family=Saira:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar px-3 fixed-top">
+      <!-- Sidebar toggle button -->
+      <button class="btn me-2" id="menu-toggle">
+        <i class="bi bi-list fs-3"></i>
+      </button>
+
+      <!-- Logo -->
+      <a class="navbar-brand logo me-2" href="#">Logo Here</a>
+
+      <!-- Search bar -->
+      <form class="d-flex mx-auto w-50">
+        <input
+          class="form-control search-input me-2"
+          type="search"
+          placeholder="Search"
+          aria-label="Search"
+        />
+        <button class="btn search-btn" type="submit">Search</button>
+      </form>
+
+      <!-- Icons on right -->
+      <div class="d-flex icon ms-auto">
+        <a href="#" class="nav-link text-light"
+          ><i class="bi bi-facebook fs-5"></i
+        ></a>
+        <a href="#" class="nav-link text-light"
+          ><i class="bi bi-twitter fs-5"></i
+        ></a>
+        <a href="#" class="nav-link text-light"
+          ><i class="bi bi-linkedin fs-5"></i
+        ></a>
+        <a href="#" class="nav-link text-light"
+          ><i class="bi bi-instagram fs-5"></i
+        ></a>
+        <a href="#" class="nav-link text-light"
+          ><i class="bi bi-youtube fs-5"></i
+        ></a>
+      </div>
+    </nav>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+      <span id="close-btn">&times;</span>
+      <a class="home" href="#"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#"><i class="fa-solid fa-address-card"></i> About</a>
+      <a href="#"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+      <a href="#"><i class="fa-brands fa-servicestack"></i> Services</a>
+      <a href="#"><i class="fa-brands fa-teamspeak"></i> Team</a>
+      <a href="#"><i class="fa-solid fa-spinner"></i> Why us</a>
+      <a href="#"><i class="fa-solid fa-credit-card"></i> Testomonials</a>
+      <a href="#"><i class="fa-solid fa-address-book"></i> Contact us</a>
+
+      <div>
+        <h1 class="contact">Contact us</h1>
+        <p class="email">
+          <i class="fa-solid fa-envelope"></i> info@example.com
+        </p>
+        <p class="email">
+          <i class="fa-solid fa-location-dot"></i> 27th Brooklyn New York, NY
+          10065
+        </p>
+        <p class="email"><i class="fa-solid fa-phone"></i> 406-871-3361</p>
+      </div>
+    </div>
+
+    <!-- Hero section start -->
+    <section class="hero">
+      <div class="image"></div>
+      <div class="text">
+        <h6>Welcome to Our COMPANY</h6>
+        <h2 class="display-1">
+          CRUSH Aggregate, LLC <br />
+          rock mining/ gravel pit
+        </h2>
+        <h3>Company</h3>
+
+        <p class="lead">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas in
+          pulvinar neque. Nulla finibus lobortis pulvinar.
+        </p>
+        <button>Start Explore Our Company</button>
+      </div>
+    </section>
+    <!-- Hero section end -->
+
+    <!-- section 01 start  -->
+    <section class="section1">
+      <div class="gray_color">
+        <div class="border_vertically"></div>
+        <div class="row row_text">
+          <div class="col-md-6 col_text">
+            <h5>Our Awesome Story</h5>
+            <h6>Check video presentation to find out more about us .</h6>
+            <p>
+              Ut euismod ultricies sollicitudin. Curabitur sed dapibus nulla.
+              Nulla eget iaculis lectus. Mauris ac maximus neque. Nam in mauris
+              quis libero sodales eleifend. Morbi varius, nulla sit amet rutrum
+              elementum, est elit finibus tellus, ut tristique elit risus at
+              metus. Sed tempor iaculis massa faucibus feugiat.
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas
+              in pulvinar neque. Nulla finibus lobortis pulvinar. Donec a
+              consectetur nulla. Nulla posuere sapien vitae lectus suscipit, et
+              pulvinar nisi tincidunt. Curabitur convallis fringilla diam sed
+              aliquam. Sed tempor iaculis massa faucibus feugiat. In fermentum
+              facilisis massa, a consequat purus viverra. Aliquam erat volutpat.
+            </p>
+            <div class="a_link">
+              <a href="#">Read more about us</a>
+            </div>
+          </div>
+          <div class="col-md-6 col_img">
+            <div class="a_link">
+              <a href="#">CRUSH Aggregate, LLC</a>
+            </div>
+            <div class="image_1">
+              <img src="./images/image 1.png" alt="" />
+            </div>
+            <div class="tran_text">
+              <p>
+                Your website is fully responsive so visitors can view your
+                content from their choice of device.f
+              </p>
+              <p>
+                Mark Antony <br />
+                Renstate CEO
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 01 end  -->
+
+    <!-- section 2 start  -->
+    <div class="projects-section">
+      <div class="projects-wrapper">
+        <!-- Left Content -->
+        <div class="left-content">
+          <span class="section-subtitle">OUR LATEST PROJECTS</span>
+          <h2 class="section-title">Our Latest Projects</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+
+        <!-- Right Content -->
+        <div class="right-content">
+          <!-- Slider -->
+          <div class="projects-slider">
+            <div class="project-card">
+              <img src="./images/image2.png" class="project-img" alt="" />
+              <div class="project-overlay">
+                <div class="project-tags">
+                  <span>Rock Mining</span><span>Gravel Pit</span>
+                </div>
+                <div class="project-number">01.</div>
+                <div class="project-info">
+                  <h3>White Walls House</h3>
+                  <p>
+                    Lorem ipsum is simply dummy text of the printing and
+                    typesetting industry.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="project-card">
+              <img src="./images/image3.png" class="project-img" alt="" />
+              <div class="project-overlay">
+                <div class="project-tags">
+                  <span>Rock Mining</span><span>Gravel Pit</span>
+                </div>
+                <div class="project-number">02.</div>
+                <div class="project-info">
+                  <h3>Project Endoran</h3>
+                  <p>
+                    Lorem ipsum is simply dummy text of the printing and
+                    typesetting industry.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Nav -->
+          <div class="projects-nav">
+            <div class="nav-arrows">
+              <button>&lt;</button>
+              <button>&gt;</button>
+            </div>
+            <div class="nav-dots">
+              <span></span><span class="active"></span><span></span>
+            </div>
+            <div class="nav-btn">
+              <a href="#">VIEW ALL PROJECTS</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- section 2 end -->
+
+    <!-- section 3 start -->
+    <section class="section3">
+      <div class="bg_color">
+        <div class="row item">
+          <div class="col-md-6 col_right">
+            <h6>What We Do</h6>
+            <h2>
+              We Offer Smarter & More Affordable Access To Construction and
+              Architecture Services. <br />
+              We Are <span class="span"> CRUSH Aggregate, LLC. </span>
+            </h2>
+          </div>
+          <div class="col-md-6 item_text">
+            <p>
+              Aiusmod tempor incididunt ut labore sed dolore magna aliquay dnim
+              ad minim veniam quis nostrud exercitation ullamco laboris nisi ut
+              aliquip ex ea reprehen deritin voluptate.
+            </p>
+            <p>
+              Nulla posuere sapien vitae lectus suscipit, et pulvinar nisi
+              tincidunt. Curabitur convallis fringilla diam sed aliquam. Aiusmod
+              tempor incididunt ut labore sed dolore magna aliquay dnim ad minim
+              veniam quis nostrud.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-2 card_row">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="custom-card">
+              <div class="icon-circle">
+                <i class="bi bi-gear"></i>
+              </div>
+              <h5>Card Heading</h5>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer
+                nec odio.
+              </p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="custom-card">
+              <div class="icon-circle">
+                <i class="bi bi-lightning-charge"></i>
+              </div>
+              <h5>Another Heading</h5>
+              <p>
+                Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla
+                quis sem.
+              </p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="custom-card">
+              <div class="icon-circle">
+                <i class="bi bi-people"></i>
+              </div>
+              <h5>Third Heading</h5>
+              <p>
+                Suspendisse potenti. Sed dignissim lacinia nunc. Curabitur
+                tortor.
+              </p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-4">
+            <div class="custom-card">
+              <div class="icon-circle">
+                <i class="bi bi-gear"></i>
+              </div>
+              <h5>Card Heading</h5>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer
+                nec odio.
+              </p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-md-4">
+            <div class="custom-card">
+              <div class="icon-circle">
+                <i class="bi bi-lightning-charge"></i>
+              </div>
+              <h5>Another Heading</h5>
+              <p>
+                Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla
+                quis sem.
+              </p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-md-4">
+            <div class="custom-card">
+              <div class="icon-circle">
+                <i class="bi bi-people"></i>
+              </div>
+              <h5>Third Heading</h5>
+              <p>
+                Suspendisse potenti. Sed dignissim lacinia nunc. Curabitur
+                tortor.
+              </p>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="main_a">
+          <div class="anchor">
+            <a href="#">
+              Download Brochure PDF
+              <i class="bi bi-arrow-right me-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 3 end -->
+
+    <!-- section 4 start -->
+    <section class="section4">
+      <div class="image">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-3">
+              <h1>254</h1>
+              <a href="#">New Visiters Every Week</a>
+            </div>
+            <div class="col-md-3">
+              <h1>12168</h1>
+              <a href="#">Happy Customers Every Year</a>
+            </div>
+            <div class="col-md-3">
+              <h1>172</h1>
+              <a href="#">Won Awards</a>
+            </div>
+            <div class="col-md-3">
+              <h1>732</h1>
+              <a href="#">Weekly Deliveries</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 4 end -->
+
+    <!-- section 5 start  -->
+    <section class="section5">
+      <div class="five_gray">
+        <div class="container_five">
+          <h3>What said about us</h3>
+          <h1>meet our team</h1>
+          <div class="row g-4 five_row">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+              <div class="profile-card">
+                <img src="./images/image5.png" alt="Card image" />
+                <div class="card-body">
+                  <h4 class="card-title">Taylor Roberts</h4>
+                  <h6 class="card-subtitle">Founder & CEO</h6>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua.
+                  </p>
+                </div>
+                <div class="card-footer">
+                  <span class="follow-text">Follow</span>
+                  <div class="icons">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-4">
+              <div class="profile-card">
+                <img src="./images/image 6.png" alt="Card image" />
+                <div class="card-body">
+                  <h4 class="card-title">Austin Evon</h4>
+                  <h6 class="card-subtitle">Main Engineer</h6>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua.
+                  </p>
+                </div>
+                <div class="card-footer">
+                  <span class="follow-text">Follow</span>
+                  <div class="icons">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-4">
+              <div class="profile-card">
+                <img src="./images/image 7.png" alt="Card image" />
+                <div class="card-body">
+                  <h4 class="card-title">Tomson</h4>
+                  <h6 class="card-subtitle">Administrator</h6>
+                  <p class="card-text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                    do eiusmod tempor incididunt ut labore et dolore magna
+                    aliqua.
+                  </p>
+                </div>
+                <div class="card-footer">
+                  <span class="follow-text">Follow</span>
+                  <div class="icons">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="main_a">
+            <div class="anchor">
+              <a href="#">
+                Download Brochure PDF
+                <i class="bi bi-arrow-right me-2"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 5 end  -->
+
+    <!-- section 6 start -->
+     
+    <!-- section 6 end -->
+
+    <!-- section 7 start -->
+    <section class="section7">
+      <div class="client">
+        <h6>What said about us</h6>
+        <h1>Testimonials and Clients</h1>
+      </div>
+    </section>
+
+    <section class="child">
+      <div class="container_p my-5">
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="profile-box">
+              <div class="profile-header">
+                <img src="./images/profile1.png" alt="Profile Picture" />
+                <h4 class="profile-name">John Doe</h4>
+              </div>
+              <hr />
+              <div class="profile-content">
+                <p>
+                  "Amet, conse ctetuer adipiscing elit, sed diam nonu mmy nibh
+                  euismod tincidunt ut laoreet dolore magna aliquam erat.
+                  Vestibulum orci felis, ullamcorper non condimentum non,
+                  ultrices ac nunc. Mauris non ligula suscipit, vulputate mi
+                  accumsan, dapibus felis. "
+                </p>
+              </div>
+              <div class="profile-footer">
+                <a href="#" class="profile-link">View Profile</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="profile-box">
+              <div class="profile-header">
+                <img src="./images/profile2.png" alt="Profile Picture" />
+                <h4 class="profile-name">Sarah Smith</h4>
+              </div>
+              <hr />
+              <div class="profile-content">
+                <p>
+                  "Vestibulum orci felis, ullamcorper non condimentum non,
+                  ultrices ac nunc. Mauris non ligula suscipit, vulputate mi
+                  accumsan, dapibus felis. Nullam sed sapien dui. Nulla auctor
+                  sit amet sem non porta. Lorem ipsum dolor sit amet, conse
+                  ctetuer adipiscing elit, sed diam nonu mmy nibh euismod
+                  tincidunt ut . "
+                </p>
+              </div>
+              <div class="profile-footer">
+                <a href="#" class="profile-link">View Profile</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="profile-box">
+              <div class="profile-header">
+                <img src="./images/profile3.png" alt="Profile Picture" />
+                <h4 class="profile-name">Michael Lee</h4>
+              </div>
+              <hr />
+              <div class="profile-content">
+                <p>
+                  "Lorem ipsum dolor sit amet, conse ctetuer adipiscing elit,
+                  sed diam nonu mmy nibh euismod tincidunt ut laoreet dolore
+                  magna aliquam erat. Vestibulum orci felis, ullamcorper non
+                  condimentum non, ultrices ac nunc. Mauris non ligula suscipit,
+                  vulputate mi accumsan, dapibus felis. "
+                </p>
+              </div>
+              <div class="profile-footer">
+                <a href="#" class="profile-link">View Profile</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 7 end -->
+
+    <!-- section 8 start  -->
+    <div class="chooseus-section">
+      <div class="row g-0 sec_eight">
+        <!-- Left side image with text overlay -->
+        <div class="col-md-6 left-img">
+          <div class="overlay-text">
+            <h4>Our promo video</h4>
+            <h2>
+              Get ready to start your exciting journey. Our company will lead
+              you through the amazing construction world.
+            </h2>
+            <button class="play-btn"><i class="bi bi-play-fill"></i></button>
+          </div>
+        </div>
+
+        <!-- Right side content -->
+        <div class="col-md-6 right-content">
+          <h3 class="section-title">WHY CHOOSE US</h3>
+
+          <!-- box 1 -->
+          <div class="info-box">
+            <div class="icon"><i class="bi bi-headset"></i></div>
+            <div class="info-text">
+              <h5>24 Hours Support</h5>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+            </div>
+          </div>
+
+          <!-- box 2 -->
+          <div class="info-box">
+            <div class="icon"><i class="bi bi-person-badge"></i></div>
+            <div class="info-text">
+              <h5>User Admin Panel</h5>
+              <p>Nulla posuere sapien vitae lectus suscipit.</p>
+            </div>
+          </div>
+
+          <!-- box 3 -->
+          <div class="info-box">
+            <div class="icon"><i class="bi bi-phone"></i></div>
+            <div class="info-text">
+              <h5>Mobile Friendly</h5>
+              <p>Curabitur convallis fringilla diam sed aliquam.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- section 8 end  -->
+
+    <!-- section 9 start -->
+    <section class="section9">
+      <div class="container_nine">
+        <h3>Get in touch with us</h3>
+        <h2>Our Contacts</h2>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="icon_i">
+              <i class="bi bi-envelope"></i>
+            </div>
+            <div class="content">
+              <h5>Our Mails</h5>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              <span class="contact-info">info@example.com</span>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="icon_i">
+              <i class="bi bi-telephone"></i>
+            </div>
+            <div class="content">
+              <h5>Our Phone</h5>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              <span class="contact-info">+1 234 567 890</span>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="icon_i">
+              <i class="bi bi-geo-alt"></i>
+            </div>
+            <div class="content">
+              <h5>Our Address</h5>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              <span class="contact-info">USA 27th Brooklyn, NY</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-bottom">
+          <div class="left-content">
+            <p>We will try to answer the letter within a short time.</p>
+            <a href="#" class="message-btn">Write Message</a>
+          </div>
+
+          <div class="follow-us">
+            <span>Follow us on:</span>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-twitter"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+
+        <div class="row images-row mt-4">
+          <!-- Left Image (8 col) -->
+          <div class="col-md-8">
+            <img
+              src="./images//image 10.png"
+              alt="Left Image"
+              class="img-fluid custom-img"
+            />
+          </div>
+
+          <!-- Right Image (5 col) -->
+          <div class="col-md-4">
+            <img
+              src="./images/image11.png"
+              alt="Right Image"
+              class="img-fluid custom-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 9 end -->
+
+    <!-- footer start  -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <!-- About Us -->
+          <div class="col-md-4 footer-col">
+            <h5>About Us <span class="section-number">01.</span></h5>
+            <p>
+              Our team takes over everything, from an idea and concept
+              development to realization. We believe in traditions and
+              incorporate them within our innovations. Client is the soul of the
+              project.
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="bi bi-facebook"></i></a>
+              <a href="#"><i class="bi bi-linkedin"></i></a>
+              <a href="#"><i class="bi bi-twitter"></i></a>
+              <a href="#"><i class="bi bi-instagram"></i></a>
+              <a href="#"><i class="bi bi-youtube"></i></a>
+            </div>
+          </div>
+
+          <!-- Contacts -->
+          <div class="col-md-4 footer-col">
+            <h5>Contacts <span class="section-number">02.</span></h5>
+            <p><strong>Call:</strong> 406-871-3361</p>
+            <p><strong>Email:</strong> info@example.com</p>
+            <p><strong>Address:</strong> USA 27TH BROOKLYN, NY</p>
+            <a href="#" class="btn-footer">Get in Touch →</a>
+          </div>
+
+          <!-- Subscribe -->
+          <div class="col-md-4 footer-col">
+            <h5>Subscribe <span class="section-number">03.</span></h5>
+            <p>
+              Want to be notified when we launch a new template or an update?
+              Just sign up and we’ll send you a notification by email.
+            </p>
+            <div class="subscribe-box">
+              <input type="email" placeholder="Your Email" />
+              <button type="submit">Send</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <div
+          class="container d-flex justify-content-between align-items-center"
+        >
+          <p>© Crush Aggregate, LLC 2025 / All Rights Reserved.</p>
+          <a href="#" class="back-to-top">Back to Top ↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- footer end  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
